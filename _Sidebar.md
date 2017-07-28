@@ -5,7 +5,7 @@
 * [Parsing](/fragmuffin/pygcode/wiki/Parsing-gcode)
 * [Interpreting](/fragmuffin/pygcode/wiki/Interpreting-gcode)
 
-**Scripts**
+**Console Commands**
 * [`pygcode-norm`](/fragmuffin/pygcode/wiki/Script-pygcode-norm)
 * [`pygcode-crop`](/fragmuffin/pygcode/wiki/Script-pygcode-crop)
 
