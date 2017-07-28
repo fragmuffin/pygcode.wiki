@@ -1,4 +1,9 @@
-* [Home](https://github.com/fragmuffin/pygcode/wiki)
-* [Writing gcode](https://github.com/fragmuffin/pygcode/wiki/Writing-gcode)
-* [Interpreting gcode](https://github.com/fragmuffin/pygcode/wiki/Interpreting-gcode)
-* [Supported gcodes](https://github.com/fragmuffin/pygcode/wiki/Supported-gcodes)
+[Home](/fragmuffin/pygcode/wiki)
+
+**Usage**
+* [Writing gcode](/fragmuffin/pygcode/wiki/Writing-gcode)
+* [Parsing gcode](/fragmuffin/pygcode/wiki/Parsing-gcode)
+* [Interpreting gcode](/fragmuffin/pygcode/wiki/Interpreting-gcode)
+
+**Information**
+* [Supported gcodes](/fragmuffin/pygcode/wiki/Supported-gcodes)
