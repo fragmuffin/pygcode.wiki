@@ -23,11 +23,14 @@ To elaborate, here are some line examples
     >>> line = Line('G01 x1 y2  f100 s1000 ; blah')
     >>> print(line)
     G01 X1 Y2 F100 S1000 ; blah
+
     >>> print(line.block)
     G01 X1 Y2 F100 S1000
+
     >>> sorted(line.block.gcodes)
     [<GCodeFeedRate: F100>,
      <GCodeSpindleSpeed: S1000>,
      <GCodeLinearMove: G01{X1, Y2}>]
+
     >>> print(line.comment)
     ; blah
