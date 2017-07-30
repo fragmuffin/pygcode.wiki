@@ -147,11 +147,11 @@ Each image shows the original (perfectly circular) arcs overlaid with the linear
 
 **Inside** `-alm i`
 
-![Inside arc linearizing method](https://github.com/fragmuffin/pygcode/blob/develop/media/arc-linearize-method-inside.png)
+![Inside arc linearizing method](/fragmuffin/pygcode/blob/master/media/arc-linearize-method-inside.png)
 
 **Outside** `-alm o`
 
-![Outside arc linearizing method](https://github.com/fragmuffin/pygcode/blob/develop/media/arc-linearize-method-outside.png)
+![Outside arc linearizing method](/fragmuffin/pygcode/blob/master/media/arc-linearize-method-outside.png)
 
 **Mid** `-alm m`
 
@@ -159,14 +159,14 @@ This method sets the maximum error-band around the arc at +-precicion/2, making 
 
 All things considered, if the `arc_precision` is set to 1/2 that of your machine, I doubt you'll notice much difference between any of these methods.
 
-![Mid arc linearizing method](https://github.com/fragmuffin/pygcode/blob/develop/media/arc-linearize-method-mid.png)
+![Mid arc linearizing method](/fragmuffin/pygcode/blob/master/media/arc-linearize-method-mid.png)
 
 **Mixing Methods** `-alm i,o`
 
 You may also mix methods by separating them with a comma: `<cw>,<ccw>`, so the example shown `i,o` uses the _inside_ method for _clockwise_ arcs, and the _outside_ method for _couter-clockwise_ arcs.
 This is a good way to carefully control the error for pocket, or profile operations.
 
-![Mixed arc linearizing method (inside, outside)](https://github.com/fragmuffin/pygcode/blob/develop/media/arc-linearize-method-mixed.png)
+![Mixed arc linearizing method (inside, outside)](/fragmuffin/pygcode/blob/master/media/arc-linearize-method-mixed.png)
 
 ## Canned Cycle Simplification
 
