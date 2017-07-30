@@ -2,9 +2,45 @@
 
 This script cuts out a portion of a gcode file so it may be executed independently of the rest of the file.
 
-    ==================
-    TODO
-    ==================
+    usage: pygcode-crop [-h] infile range
+
+    Remove gcode before and after given 'from' and 'to' conditions.
+
+    positional arguments:
+      infile      gcode file to crop
+      range       file range to crop, format [from]:[to] (details below)
+
+    optional arguments:
+      -h, --help  show this help message and exit
+
+    Range Format:
+        range must be of the format:
+            [condition[,condition...]]:[condition[,condition...]]
+        the first condition(s) are true for the first line included in the cropped area
+        the second set are true for the first line excluded after the cropped area
+
+        Conditions:
+        each condition is of the format:
+            {variable}{operation}{number}
+        or, more specifically:
+            [[{a,b,c,n,x,y,z}]{=,!=,<,<=,>,>=}]{number}
+
+        Condition Variables:
+            n     - file's line number
+            a|b|c - machine's angular axis
+            x|y|z - machine's absolute coordinate
+
+        Example Ranges:
+            "100:200" will crop lines 100-199 (inclusive)
+            "z<=-2:" will isolate everything after the machine crosses z=-2
+            "x>10,y>10:n>=123" starts cropped area where both x and y exceed 10,
+                but only before line 123
+
+        Limitations:
+            Only takes points from start and finish of a gcode operation, so a line
+            through a condition region, or an arc that crosses a barrier will NOT
+            trigger the start or stop of cropping.
+            Probe alignment operations will not change virtual machine's position.
 
 
 ## Example Uses
