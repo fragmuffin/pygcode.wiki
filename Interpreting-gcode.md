@@ -70,7 +70,7 @@ the one in question.
 
 For a more practical use of machines & interpreting gcode, have a look
 at
-[pygcode-normalize.py](https://github.com/fragmuffin/pygcode/blob/master/scripts/pygcode-normalize.py)
+[the pygcode-norm script](/fragmuffin/pygcode/blob/master/scripts/pygcode-norm)
 
 At the time of writing this, that script converts arcs to linear codes,
 and expands drilling cycles to basic movements (so my
