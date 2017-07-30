@@ -27,8 +27,8 @@ This script cuts out a portion of a gcode file so it may be executed independent
 
         Condition Variables:
             n     - file's line number
-            a|b|c - machine's angular axis
-            x|y|z - machine's absolute coordinate
+            a|b|c - machine's angular axes
+            x|y|z - machine's linear axes
 
         Example Ranges:
             "100:200" will crop lines 100-199 (inclusive)
