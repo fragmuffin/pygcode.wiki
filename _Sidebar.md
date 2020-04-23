@@ -11,3 +11,4 @@
 
 **Information**
 * [Supported gcodes](/fragmuffin/pygcode/wiki/Supported-gcodes)
+* [Scripts using `pygcode`](/fragmuffin/pygcode/wiki/Scripts-using-pygcode)
